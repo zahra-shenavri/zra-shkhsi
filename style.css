@@ -1,0 +1,76 @@
+body {
+    background: radial-gradient(circle, #555 0%, #000 70%);
+    font-family: 'Vazirmatn', Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+nav a:hover {
+    transform: scale(1.2);
+    color: #e2bb58;
+}
+
+#home .container {
+    display: flex;
+    justify-content: space-between; /* لوگو چپ، متن راست */
+    align-items: center;
+    gap: 40px;
+}
+.logoo img{
+    width: 250px;
+}
+.name {
+    font-size: 1.2rem;
+    color: #e2bb58;
+    text-align: center;
+}
+
+#about {
+    margin: 30px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+footer img{
+    width: 40px;
+    height: 40px;
+    filter: invert(1);
+    transition: transform 0.3s ease;
+}
+footer img:hover{
+    transform: scale(1.2);
+}
+
+@media(max-width: 600px) {
+    #home .container{
+        flex-direction: column;
+        text-align: center;
+    }
+    .logoo img{
+        margin-bottom: 20px;
+    }
+}
